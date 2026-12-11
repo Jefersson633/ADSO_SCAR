@@ -1,0 +1,103 @@
+{
+  "users": [
+    {
+      "email": "admin@dulcedip.com",
+      "password": "$2a$10$F6JA97/VGiG6oeQ4hpzgB.C7LwW.uJf45LT1hubqgQbWT3lWfds/e",
+      "name": "Neila Administradora",
+      "rol": "admin",
+      "id": 1
+    },
+    {
+      "email": "repartidor@dulcedip.com",
+      "password": "$2a$10$N9mSAOun2QVzrYKRCTUJB.ZtkzZGrWTS6d3Du2q2gbY2aYCShXsMW",
+      "name": "Carlos Repartidor",
+      "rol": "repartidor",
+      "id": 2
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Queso Crema Frutal (130g)"
+    },
+    {
+      "id": 2,
+      "name": "Queso Crema Frutal (230g)"
+    },
+    {
+      "id": 3,
+      "name": "Sabores Especiales / Gourmet"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Queso Crema Feijoa 130g",
+      "price": 12000,
+      "stock": 25,
+      "categoryId": 1,
+      "image": "Feijoa(130g).png"
+    },
+    {
+      "id": 2,
+      "name": "Queso Crema Café 130g",
+      "price": 12000,
+      "stock": 20,
+      "categoryId": 3,
+      "image": "Café(130g).png"
+    },
+    {
+      "id": 3,
+      "name": "Queso Crema Durazno 130g",
+      "price": 12000,
+      "stock": 18,
+      "categoryId": 1,
+      "image": "Durazno(130g).png"
+    },
+    {
+      "id": 4,
+      "name": "Queso Crema Maracuyá 130g",
+      "price": 12000,
+      "stock": 22,
+      "categoryId": 1,
+      "image": "Maracuya(130g).png"
+    },
+    {
+      "id": 5,
+      "name": "Queso Crema Fresa 130g",
+      "price": 12000,
+      "stock": 30,
+      "categoryId": 1,
+      "image": "Fresa(130g).png"
+    },
+    {
+      "id": 6,
+      "name": "Queso Crema Mango 230g",
+      "price": 18000,
+      "stock": 15,
+      "categoryId": 2,
+      "image": "Mango(230g).png"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "cliente": "Laura Gómez",
+      "productId": 1,
+      "cantidad": 2,
+      "total": 24000,
+      "metodoPago": "Nequi",
+      "estado": "Completado",
+      "fecha": "2026-12-11"
+    }
+  ],
+  "deliveries": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "direccion": "Calle 65 Sur # 78-20, Bosa",
+      "repartidor": "Carlos Repartidor",
+      "estado": "En camino"
+    }
+  ]
+}

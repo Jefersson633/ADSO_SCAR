@@ -1,0 +1,130 @@
+.users-container {
+  color: #E2E8F0;
+}
+
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.users-header h2,
+.users-header h3 {
+  color: #C6AF69;
+  margin: 0;
+  font-weight: 700;
+}
+
+.btn-primary,
+.btn-create {
+  background-color: #198754;
+  color: #ffffff;
+  border: 1px solid #C6AF69;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover,
+.btn-create:hover {
+  background-color: #157347;
+}
+
+.users-table-container,
+.table-container {
+  overflow-x: auto;
+  background-color: #121A18;
+  border: 1px solid rgba(198, 175, 105, 0.25);
+  border-radius: 10px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #E2E8F0;
+}
+
+.users-table th {
+  background-color: #1A2421;
+  color: #C6AF69;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid rgba(198, 175, 105, 0.3);
+}
+
+.users-table td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.users-table tr:hover {
+  background-color: rgba(198, 175, 105, 0.06);
+}
+
+.user-form-container,
+.user-details-container,
+.modal-content {
+  background-color: #1A2421;
+  color: #E2E8F0;
+  border: 1px solid rgba(198, 175, 105, 0.35);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.user-form-container h3,
+.user-details-container h3 {
+  color: #C6AF69;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  color: #E2E8F0;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  background-color: #121A18;
+  color: #E2E8F0;
+  border: 1px solid #495057;
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.btn-edit,
+.btn-view {
+  background-color: transparent;
+  color: #C6AF69;
+  border: 1px solid #C6AF69;
+  border-radius: 6px;
+  padding: 0.3rem 0.65rem;
+  margin-right: 0.4rem;
+  cursor: pointer;
+}
+
+.btn-delete,
+.btn-cancel {
+  background-color: transparent;
+  color: #dc3545;
+  border: 1px solid #dc3545;
+  border-radius: 6px;
+  padding: 0.3rem 0.65rem;
+  cursor: pointer;
+}
